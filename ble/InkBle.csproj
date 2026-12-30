@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>false</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <OutputType>Exe</OutputType>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <PlatformTarget>x64</PlatformTarget>
+    <AutomaticallyUseReferenceAssemblyPackages>false</AutomaticallyUseReferenceAssemblyPackages>
+    <Meta>$(SystemRoot)\System32\WinMetadata</Meta>
+  </PropertyGroup>
+  <ItemGroup>
+
+    <Reference Include="$(Meta)\Windows.Foundation.winmd;$(Meta)\Windows.Devices.winmd;$(Meta)\Windows.Storage.winmd">
+      <Private>false</Private>
+    </Reference>
+    <Compile Include="../src/Protocol.cs" Link="Protocol.cs" />
+  </ItemGroup>
+</Project>
