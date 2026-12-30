@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.db
+*.db-*
+artifacts/
+*.log
+*.local.json
+*.png.tmp
+*.sqlite*

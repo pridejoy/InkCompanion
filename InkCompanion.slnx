@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ble/InkBle.csproj" />
+  <Project Path="src/InkCompanion.csproj" />
+  <Project Path="tests/Checks.csproj" />
+</Solution>
